@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal Portfolio of Deepak Sahni - Digital Marketing Specialist & Web Growth Enthusiast. Showcasing branding, SEO, social media, and web development skills.">
+  <title>Deepak Sahni | Digital Marketing & Web Growth Specialist</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       BACKGROUND ANIMATION & FLOATING GLOWS
+       ========================================== -->
+  <canvas id="particles-canvas" class="background-canvas"></canvas>
+  <div class="glowing-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ==========================================
+       STICKY GLASSMORPHIC HEADER / NAVIGATION
+       ========================================== -->
+  <header>
+    <div class="navbar">
+      <a href="#hero" class="logo">
+        <span>DS</span><span class="logo-dot">.</span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="burger-menu" id="mobile-nav-toggle">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       MAIN CONTENT WRAPPER
+       ========================================== -->
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-tag">
+            <i data-lucide="sparkles" class="hero-tag-icon"></i>
+            <span>Open for Marketing & DS Projects</span>
+          </div>
+          <h1 class="hero-title">
+            <span>Hi, I'm Deepak</span>
+            <span class="name-highlight">Sahni</span>
+          </h1>
+          <p class="hero-tagline">
+            Digital Marketing <span>|</span> Branding <span>|</span> Web Growth Enthusiast
+          </p>
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <i data-lucide="mail"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Cube Visualizer -->
+        <div class="hero-visual reveal">
+          <div class="cube-container">
+            <div class="cube-canvas">
+              <div class="cube-face cube-face-front">
+                <div class="cube-content">
+                  <i data-lucide="search" class="tech-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-cyan)">
+                    SEO</p>
+                </div>
+              </div>
+              <div class="cube-face cube-face-back">
+                <div class="cube-content">
+                  <i data-lucide="code" class="tech-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-cyan)">
+                    Code</p>
+                </div>
+              </div>
+              <div class="cube-face cube-face-left">
+                <div class="cube-content">
+                  <i data-lucide="layout" class="wordpress-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-purple)">
+                    WordPress</p>
+                </div>
+              </div>
+              <div class="cube-face cube-face-right">
+                <div class="cube-content">
+                  <i data-lucide="trending-up" class="marketing-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-pink)">
+                    Growth</p>
+                </div>
+              </div>
+              <div class="cube-face cube-face-top">
+                <div class="cube-content">
+                  <i data-lucide="share-2" class="marketing-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-pink)">
+                    Social</p>
+                </div>
+              </div>
+              <div class="cube-face cube-face-bottom">
+                <div class="cube-content">
+                  <i data-lucide="award" class="wordpress-icon-cube"></i>
+                  <p
+                    style="margin-top: 10px; font-weight: 600; font-size: 0.8rem; text-transform: uppercase; color: var(--primary-purple)">
+                    Branding</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Discover My Brand</span>
+          <h2 class="section-title">Fusing Marketing with Code</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Glassmorphism Brand Badge -->
+          <div class="about-visual reveal">
+            <div class="brand-badge-wrapper">
+              <div class="brand-badge">
+                <span class="brand-logo-text">DS</span>
+                <span class="brand-logo-sub">Portfolio</span>
+              </div>
+
+              <!-- Floating Stats -->
+              <div class="about-stat about-stat-1">
+                <div class="about-stat-icon">
+                  <i data-lucide="rocket"></i>
+                </div>
+                <div class="about-stat-info">
+                  <h4>Growth Mindset</h4>
+                  <p>SEO & Traffic Focus</p>
+                </div>
+              </div>
+
+              <div class="about-stat about-stat-2">
+                <div class="about-stat-icon">
+                  <i data-lucide="cpu"></i>
+                </div>
+                <div class="about-stat-info">
+                  <h4>BCA Graduate</h4>
+                  <p>Kurukshetra University</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <h3>I build online presences that <span>convert</span> and <span>grow</span>.</h3>
+            <p>
+              I am a Digital Marketing enthusiast with a strong interest in building digital authority, creative
+              branding, and execution of online growth strategies. My approach merges audience insights with solid web
+              technologies to create high-impact websites.
+            </p>
+            <p>
+              I recently graduated with a Bachelor of Computer Applications (BCA) from Kurukshetra University (KUK). In
+              addition to digital marketing strategies, I have intermediate skills in HTML, CSS, and JavaScript. I also
+              design functional e-commerce and corporate websites using WordPress.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <i data-lucide="check-circle-2"></i>
+                </div>
+                <div class="highlight-info">
+                  <h5>Branding & Growth</h5>
+                  <p>Formulating customized brand growth paths.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <i data-lucide="check-circle-2"></i>
+                </div>
+                <div class="highlight-info">
+                  <h5>Web Development</h5>
+                  <p>Creating responsive layouts using HTML, CSS & JS.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <i data-lucide="check-circle-2"></i>
+                </div>
+                <div class="highlight-info">
+                  <h5>WordPress Design</h5>
+                  <p>Constructing high-converting WordPress sites.</p>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon">
+                  <i data-lucide="check-circle-2"></i>
+                </div>
+                <div class="highlight-info">
+                  <h5>Modern Marketing</h5>
+                  <p>Executing SEO and Social Media campaigns.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="skills reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Proficiencies</span>
+          <h2 class="section-title">My Professional Skill Set</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Column 1: Marketing Skills (Circular Progress) -->
+          <div class="skills-column">
+            <h3>
+              <i data-lucide="megaphone"></i>
+              <span>Digital Marketing Skills</span>
+            </h3>
+
+            <div class="skills-circular-container">
+              <!-- Skill: SEO -->
+              <div class="skill-circular-item">
+                <div class="svg-circle-container">
+                  <svg>
+                    <circle cx="60" cy="60" r="54" class="circle-bg"></circle>
+                    <circle cx="60" cy="60" r="54" class="circle-progress circle-progress-seo" data-percent="90">
+                    </circle>
+                  </svg>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <h4>Search Engine Optimization</h4>
+              </div>
+
+              <!-- Skill: Social Media Marketing -->
+              <div class="skill-circular-item">
+                <div class="svg-circle-container">
+                  <svg>
+                    <circle cx="60" cy="60" r="54" class="circle-bg"></circle>
+                    <circle cx="60" cy="60" r="54" class="circle-progress circle-progress-smm" data-percent="85">
+                    </circle>
+                  </svg>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <h4>Social Media Marketing</h4>
+              </div>
+
+              <!-- Skill: Branding -->
+              <div class="skill-circular-item">
+                <div class="svg-circle-container">
+                  <svg>
+                    <circle cx="60" cy="60" r="54" class="circle-bg"></circle>
+                    <circle cx="60" cy="60" r="54" class="circle-progress circle-progress-growth" data-percent="80">
+                    </circle>
+                  </svg>
+                  <span class="skill-percent">80%</span>
+                </div>
+                <h4>Branding & Growth</h4>
+              </div>
+
+              <!-- Skill: Content Strategy -->
+              <div class="skill-circular-item">
+                <div class="svg-circle-container">
+                  <svg>
+                    <circle cx="60" cy="60" r="54" class="circle-bg"></circle>
+                    <circle cx="60" cy="60" r="54" class="circle-progress circle-progress-content" data-percent="75">
+                    </circle>
+                  </svg>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <h4>Content Strategy</h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Technical Skills (Linear Progress Bars) -->
+          <div class="skills-column">
+            <h3>
+              <i data-lucide="terminal"></i>
+              <span>Technical & Web Skills</span>
+            </h3>
+
+            <div class="skills-linear-container">
+              <!-- WordPress -->
+              <div class="skill-linear-item">
+                <div class="skill-info-linear">
+                  <h4>WordPress Website Development</h4>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-percent="90"></div>
+                </div>
+              </div>
+
+              <!-- CSS -->
+              <div class="skill-linear-item">
+                <div class="skill-info-linear">
+                  <h4>CSS (Basic to Intermediate)</h4>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-percent="75"></div>
+                </div>
+              </div>
+
+              <!-- HTML -->
+              <div class="skill-linear-item">
+                <div class="skill-info-linear">
+                  <h4>HTML (Basic)</h4>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-percent="85"></div>
+                </div>
+              </div>
+
+              <!-- JavaScript -->
+              <div class="skill-linear-item">
+                <div class="skill-info-linear">
+                  <h4>JavaScript (Basic)</h4>
+                  <span>40%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar-fill" data-percent="60"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">My Creative Work</span>
+          <h2 class="section-title">Case Studies & Portfolios</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Fine Clothing WordPress -->
+          <div class="project-card glass-card reveal">
+            <div class="project-card-inner">
+              <div class="project-img-wrapper">
+                <span class="project-tag-absolute">WordPress Store</span>
+                <img src="assets/fine_clothing_wp.png" alt="Fine Clothing WordPress Store Preview" class="project-img">
+                <div class="project-img-overlay"></div>
+              </div>
+
+              <div class="project-info">
+                <h3 class="project-title">Fine Clothing Website (WordPress)</h3>
+                <p class="project-description">
+                  A high-performing fashion e-commerce website designed and configured using WordPress. Features full
+                  product grids, shopping cart integration, customer profiles, and landing pages built to maximize
+                  customer conversion rates.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">WordPress</span>
+                  <span class="tech-tag">WooCommerce</span>
+                  <span class="tech-tag">Elementor</span>
+                  <span class="tech-tag">E-commerce</span>
+                  <span class="tech-tag">SEO</span>
+                </div>
+
+                <div class="project-actions">
+                  <!-- Note: You can replace this link with your actual live project link -->
+                  <a href="https://fineclothing8.wordpress.com/" target="_blank" rel="noopener" class="btn btn-primary">
+                    <span>View Live Site</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: Fine Clothing Coding version -->
+          <div class="project-card glass-card reveal">
+            <div class="project-card-inner">
+              <div class="project-img-wrapper">
+                <span class="project-tag-absolute">Custom Code</span>
+                <img src="assets/fine_clothing_code.png" alt="Fine Clothing Custom HTML/CSS/JS Store Preview"
+                  class="project-img">
+                <div class="project-img-overlay"></div>
+              </div>
+
+              <div class="project-info">
+                <h3 class="project-title">Fine Clothing Website (Coding Version)</h3>
+                <p class="project-description">
+                  A fully responsive e-commerce web platform engineered from scratch. Built with a mobile-first
+                  philosophy, utilizing responsive CSS Grid structures,
+                  custom slide-out navigation drawers, and modern performance-optimized CSS.
+                </p>
+                <div class="project-tech-stack">
+                  <span class="tech-tag">HTML5</span>
+                  <span class="tech-tag">CSS3 (Grid/Flexbox)</span>
+                  <span class="tech-tag">JavaScript (ES6)</span>
+                  <span class="tech-tag">Responsive Design</span>
+                </div>
+
+                <div class="project-actions">
+                  <!-- Note: You can replace this link with your actual live Netlify link -->
+                  <a href="https://fineclothing.netlify.app" target="_blank" rel="noopener" class="btn btn-primary">
+                    <span>View Live Site</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONTACT SECTION -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">Reach Out</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-panel reveal">
+            <div class="contact-info-desc">
+              <h3>Have a project in mind?</h3>
+              <p>
+                Whether you need to boost your search rankings, configure high-converting WordPress workflows, design
+                dynamic custom layouts, or build brand growth strategies—I'm ready to collaborate!
+              </p>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="mail"></i>
+                </div>
+                <div class="contact-item-info">
+                  <h5>Email Me</h5>
+                  <p>deepaksahni70822@gmail.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div class="contact-item-info">
+                  <h5>Location</h5>
+                  <p>Kurukshetra, Haryana, India</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <i data-lucide="briefcase"></i>
+                </div>
+                <div class="contact-item-info">
+                  <h5>Availability</h5>
+                  <p>Freelance / Full-Time</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials-container">
+              <h4>Follow Me</h4>
+              <div class="social-links">
+
+                <a href="https://www.linkedin.com/in/deepak-sahni01" target="_blank" class="social-btn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://x.com/DeepakSahni001" target="_blank" class="social-btn">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="https://github.com/deepaksahni01" target="_blank" class="social-btn">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://www.instagram.com/mahakal__bhagt__01" target="_blank" class="social-btn">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="contact-form-card glass-card reveal">
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name" class="form-label">Full Name</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="user"></i>
+                    <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+                  </div>
+                  <span class="error-msg">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-email" class="form-label">Email Address</label>
+                  <div class="input-wrapper">
+                    <i data-lucide="mail"></i>
+                    <input type="email" id="form-email" class="form-control" placeholder="john@example.com" required>
+                  </div>
+                  <span class="error-msg">Please enter a valid email address.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <div class="input-wrapper">
+                  <i data-lucide="file-text"></i>
+                  <input type="text" id="form-subject" class="form-control" placeholder="Project Inquiry" required>
+                </div>
+                <span class="error-msg">Please enter a subject.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Your Message</label>
+                <textarea id="form-message" class="form-control" placeholder="Hi Devansh, I would like to build..."
+                  required></textarea>
+                <span class="error-msg" style="bottom: -22px;">Please enter your message.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 15px;">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       MINIMAL PROFESSIONAL FOOTER
+       ========================================== -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-nav">
+        <a href="#hero" class="footer-nav-link">Home</a>
+        <a href="#about" class="footer-nav-link">About</a>
+        <a href="#skills" class="footer-nav-link">Skills</a>
+        <a href="#projects" class="footer-nav-link">Projects</a>
+        <a href="#contact" class="footer-nav-link">Contact</a>
+      </div>
+      <p class="copyright">
+        &copy; 2026 Deepak Sahni. Built with custom code. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       FLOATING FORM NOTIFICATION
+       ========================================== -->
+  <div id="form-notification" class="form-notification">
+    <div class="notification-icon"></div>
+    <div class="notification-text"></div>
+  </div>
+
+  <!-- ==========================================
+       EXTERNAL SCRIPTS & CDNs
+       ========================================== -->
+  <!-- Lucide Icon Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    // Initialize icons globally
+    lucide.createIcons();
+  </script>
+
+  <!-- Custom Portfolio Logic -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>
